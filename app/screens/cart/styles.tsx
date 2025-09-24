@@ -1,0 +1,228 @@
+import {StyleSheet} from 'react-native';
+import {Theme} from '../../theme/Theme';
+import {SizeConfig} from '../../assets/size/size';
+
+export const createStyles = (theme: Theme, selectedTab?: any) =>
+  StyleSheet.create({
+    listBody: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      marginHorizontal: SizeConfig.width * 1.5,
+      marginVertical: SizeConfig.height * 1,
+    },
+    listItemStyles: {
+      backgroundColor: theme.colors.background,
+      borderColor: theme.dark ? theme.colors.background : '#E9E9E9',
+      borderWidth: 1,
+      // height: SizeConfig.height *
+    },
+    headerContainer: {
+      flexDirection: 'column',
+      paddingHorizontal: SizeConfig.width * 3,
+      flex: 1,
+    },
+    listHeader: {
+      fontSize: SizeConfig.fontSize * 3.5,
+      fontFamily: 'Outfit-Regular',
+      color: theme.colors.text,
+    },
+    price: {
+      fontSize: SizeConfig.fontSize * 3.5,
+      fontFamily: 'Outfit-Medium',
+      color: theme.colors.text,
+      marginTop: SizeConfig.height * 1.2,
+    },
+    removeText: {
+      fontFamily: 'Outfit-Medium',
+      fontSize: SizeConfig.fontSize * 3.5,
+      textAlign: 'center',
+      color: '#8A8A8A',
+    },
+    container: {
+      flex: 1,
+      backgroundColor: theme.colors.backgroundColor03,
+      paddingBottom: SizeConfig.height * 8,
+    },
+    listContainer: {
+      flex: 1,
+      padding: '2%',
+    },
+    bodyHeaderContainer: {
+      flexDirection: 'row',
+      backgroundColor: '#ffffff',
+      height: SizeConfig.height * 12,
+      alignItems: 'center',
+      padding: '5%',
+    },
+    btnContainer: {
+      flex: 1,
+      paddingTop: SizeConfig.height * 0.5,
+      paddingBottom: SizeConfig.height * 1.5,
+      flexDirection: 'row',
+      paddingHorizontal: SizeConfig.width * 3.5,
+      backgroundColor: theme.colors.background,
+    },
+    selectedButton: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      borderRadius: SizeConfig.width * 4,
+      height: SizeConfig.height * 7,
+      flex: 1,
+      backgroundColor: '#6060EF',
+      paddingVertical: SizeConfig.height * 2,
+      paddingHorizontal: SizeConfig.width * 3,
+      elevation: 0,
+    },
+    unselectedButton: {
+      justifyContent: 'center',
+      borderRadius: SizeConfig.width * 4,
+      height: SizeConfig.height * 7,
+      flex: 1,
+      paddingVertical: SizeConfig.height * 2,
+      paddingHorizontal: SizeConfig.width * 3,
+      backgroundColor: theme.dark ? '#353A50' : theme.colors.buttonBackground,
+      elevation: 0,
+    },
+
+    imageContainer: {
+      // width: '100%',
+      alignItems: 'center',
+      marginBottom: SizeConfig.height * 2.5,
+      marginTop: SizeConfig.height * 10,
+    },
+    image: {
+      width: SizeConfig.width * 52,
+      height: SizeConfig.height * 25,
+      objectFit: 'contain',
+    },
+    listImageContainer: {
+      width: SizeConfig.width * 22,
+      height: SizeConfig.height * 11,
+      backgroundColor: theme.dark ? theme.colors.mainBackground : '#F4F4F4',
+      borderRadius: SizeConfig.width * 5,
+      alignItems: 'center',
+      justifyContent: 'center',
+    },
+    listImageContainerCars: {
+      width: SizeConfig.width * 30,
+      aspectRatio: 14 / 9,
+      alignItems: 'center',
+      justifyContent: 'center',
+    },
+    listImage: {
+      // resizeMode: 'cover',
+      aspectRatio: 1,
+      width: '100%',
+    },
+    listImageCars: {
+      resizeMode: 'cover',
+      aspectRatio: 16 / 9,
+      width: '100%',
+    },
+    textContainer: {
+      alignItems: 'center',
+      height: '12%',
+    },
+    text: {
+      fontSize: SizeConfig.fontSize * 3.8,
+      color: theme.colors.text,
+      fontFamily: 'Outfit-Medium',
+      fontWeight: '500',
+    },
+    textContent: {
+      fontSize: SizeConfig.fontSize * 2,
+      fontWeight: '400',
+      color: 'black',
+      fontFamily: 'Outfit-Regular',
+    },
+    button: {
+      justifyContent: 'center',
+      alignSelf: 'center',
+      borderRadius: SizeConfig.width * 4,
+      flex: 1,
+      backgroundColor: theme.colors.buttonBackgroundColor,
+      paddingVertical: SizeConfig.height * 2.25,
+      paddingHorizontal: SizeConfig.width * 8,
+      marginVertical: SizeConfig.height * 5,
+      elevation: theme.dark ? 0 : 5,
+    },
+    buttonText: {
+      fontSize: SizeConfig.fontSize * 3.7,
+      fontWeight: '400',
+      color: theme.colors.text,
+      fontFamily: 'Outfit-Regular',
+    },
+    activeButtonText: {
+      fontSize: SizeConfig.fontSize * 4.3,
+      color: theme.dark ? '#ffffff' : selectedTab ? '#ffffff' : '#000000',
+      fontFamily: 'Outfit-Regular',
+      fontWeight: '400',
+    },
+    inactiveButtonText: {
+      fontSize: SizeConfig.fontSize * 4.3,
+      color: theme.dark ? '#ffffff' : '#000000',
+      fontFamily: 'Outfit-Regular',
+      fontWeight: '400',
+    },
+    listItem: {
+      paddingVertical: '2%',
+      borderRadius: SizeConfig.height * 2.3,
+      marginVertical: 5,
+      paddingHorizontal: SizeConfig.width * 2,
+      width: '100%',
+      backgroundColor: theme.colors.background,
+    },
+
+    priceContainer: {
+      flexDirection: 'row',
+    },
+    carImage: {
+      width: SizeConfig.width * 26,
+      height: SizeConfig.height * 12,
+      objectFit: 'contain',
+      marginLeft: SizeConfig.width * 2,
+    },
+    btn: {
+      flexDirection: 'row',
+      gap: SizeConfig.width * 3.5,
+    },
+
+    mainContainer: {
+      flexDirection: 'row',
+      marginBottom: SizeConfig.height * 1.5,
+      padding: SizeConfig.width * 3,
+      alignContent: 'center',
+      alignItems: 'center',
+      gap: SizeConfig.width * 3,
+      justifyContent: 'space-between',
+      backgroundColor: theme.colors.background,
+      borderColor: theme.dark ? theme.colors.background : '#E9E9E9',
+      borderRadius: SizeConfig.width * 5,
+      borderWidth: SizeConfig.width * 0.2,
+    },
+    deleteContainer: {
+      flex: 1,
+      backgroundColor: theme.dark ? '#353A50' : '#E4E4E3',
+      alignItems: 'center',
+      borderRadius: SizeConfig.width * 4.1,
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      paddingHorizontal: SizeConfig.width * 3.5,
+      marginBottom: SizeConfig.height,
+    },
+    deleteText: {
+      color: theme.dark ? '#FF6E6E' : '#FF0000',
+      fontFamily: 'Outfit-Regular',
+      fontSize: SizeConfig.fontSize * 3.5,
+      paddingLeft: SizeConfig.width * 1.7,
+    },
+    list: {
+      marginVertical: SizeConfig.height * 2,
+      flexDirection: 'row',
+      alignContent: 'center',
+      justifyContent: 'center',
+      gap: SizeConfig.width * 2,
+      alignItems: 'center',
+      opacity: 0.5,
+    },
+  });
